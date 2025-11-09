@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NAGUKU NỨNG CAC 👙</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Màn hình đăng nhập key -->
+  <div id="login-screen" class="screen">
+    <div class="brand">
+      <h1>NAGUKU NỨNG CAC 👙</h1>
+      <p class="admin">Admin: ROSE 12C10👙</p>
+    </div>
+
+    <div class="login-box">
+      <label for="key-input">Nhập Key (bắt đầu bằng <strong>NARU-</strong>):</label>
+      <input id="key-input" placeholder="Nhập key của bạn..." />
+      <!-- Đã xoá phần ví dụ nhỏ -->
+      <button id="btn-validate">XÁC NHẬN</button>
+    </div>
+
+    <div class="device-info small">
+      <strong>Device UID:</strong> <span id="device-uid">Naru-nứng-cac</span><br>
+      <strong>Trình duyệt:</strong> <span id="device-browser"></span>
+    </div>
+
+    <div class="blinker">Đang chờ nhập key...</div>
+  </div>
+
+  <!-- Menu chính (khóa cho tới khi key hợp lệ) -->
+  <div id="menu-screen" class="screen hidden">
+    <header class="menu-header">
+      <h2>MENEU — NAGUKU NỨNG CAC 👙</h2>
+      <div id="status-strip" class="status-strip">
+        <span id="key-status">Key: —</span>
+        <span id="key-expire">Hạn dùng: —</span>
+        <button id="btn-logout" class="small">Đăng xuất key</button>
+      </div>
+    </header>
+
+    <main class="menu-body">
+      <section class="device-panel">
+        <h3>Thông tin thiết bị</h3>
+        <ul>
+          <li><strong>UID:</strong> <span id="uid-panel">Naru-nứng-cac</span></li>
+          <li><strong>Trình duyệt:</strong> <span id="browser-panel"></span></li>
+          <li><strong>Ngôn ngữ:</strong> <span id="lang-panel"></span></li>
+        </ul>
+      </section>
+
+      <section class="functions">
+        <h3>Chức năng</h3>
+        <div class="func-grid">
+          <div class="func">
+            <div class="func-row">
+              <span class="icon">🎯</span>
+              <span class="label">AIMBOT</span>
+            </div>
+            <label class="switch">
+              <input type="checkbox" data-func="aimbot">
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="func">
+            <div class="func-row"><span class="icon">⚡</span><span class="label">NHẠY</span></div>
+            <label class="switch">
+              <input type="checkbox" data-func="nhay">
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="func">
+            <div class="func-row"><span class="icon">💀</span><span class="label">AIMHEAD</span></div>
+            <label class="switch">
+              <input type="checkbox" data-func="aimhead">
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="func">
+            <div class="func-row"><span class="icon">🎚️</span><span class="label">SENSI & NORECOI</span></div>
+            <label class="switch">
+              <input type="checkbox" data-func="sensi">
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="func">
+            <div class="func-row"><span class="icon">🖼️</span><span class="label">PIXX LỐ</span></div>
+            <label class="switch">
+              <input type="checkbox" data-func="pixxlo">
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="func">
+            <div class="func-row"><span class="icon">📉</span><span class="label">PIXX RUNG</span></div>
+            <label class="switch">
+              <input type="checkbox" data-func="pixxrung">
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="func">
+            <div class="func-row"><span class="icon">🪢</span><span class="label">KÉO ĐẦM</span></div>
+            <label class="switch">
+              <input type="checkbox" data-func="keodam">
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button id="open-ff">MỞ ỨNG DỤNG FREE FIRE</button>
+        <button id="show-notify" class="small">Thông báo bật/tắt (hiện góc phải)</button>
+      </section>
+    </main>
+
+    <!-- Hiển thị thông báo bật/tắt (xuất hiện góc phải rồi ẩn) -->
+    <div id="toast" class="toast hidden"></div>
+
+    <footer class="footer">
+      <small>Giao diện 7 màu: sẽ nhấp nháy khi chuyển từ login → meneu</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
